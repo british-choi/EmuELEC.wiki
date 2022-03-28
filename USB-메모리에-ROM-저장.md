@@ -1,6 +1,6 @@
 EmuELEC는 USB 메모리나 외장 HDD에 ROM을 마운트할 수 있습니다.
 
-NTFS/EXFAT 형식으로 포맷하는 것을 권장하지만 FAT32 및 EXT4도 잘 동작합니다.
+NTFS/exFAT 형식으로 포맷하는 것을 권장하지만 FAT32 및 EXT4도 잘 동작합니다.
 
 USB 미디어의 root에 "roms"라는 폴더를 만들고 roms 폴더 안에 "emuelecroms"(확장자 없음!)라는 **파일**(폴더 아님)을 만듭니다.
 
