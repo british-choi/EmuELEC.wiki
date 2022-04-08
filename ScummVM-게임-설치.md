@@ -11,3 +11,4 @@
 10. korean.trs 파일과 한글 font 파일(korean.fnt, korean00.fnt etc)은 게임 디릭토리(최상위 디렉토리)에 copy해 놓고 ScummVM 게임 스캔을 실행합니다.
 11. V2 mode로 패치된 한글 게임은 정상적으로 ScummVM 게임 스캔 실행시 한글 게임으로 정상 인식합니다.
 
+[ScummVM 한글화 패치](https://github.com/british-choi/ScummVM-Kor-Trs)
