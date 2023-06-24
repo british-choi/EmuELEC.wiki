@@ -1,5 +1,17 @@
 ## EmuELEC 사용자를 위한 FBNeo 한글 패치 정보 (작성중)
 
+***
+## [[Irem M92] 야구격투 리그맨 - 한글 패치 v1.0](https://dsno.tistory.com/3964)
+
+![야구격투 리그맨](https://img1.daumcdn.net/thumb/R1280x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdn%2FlWwIm%2FbtskMm9EDNk%2FxoXO8GVHDFZNyfg7CNdmNK%2Fimg.png)
+
+***
+
+## [[CPS-1] [CPS-1] 캡틴 코만도 - 한글 패치 v1.0](https://dsno.tistory.com/4199)
+![캡틴 코만도](https://img1.daumcdn.net/thumb/R1280x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdn%2F5h7Z3%2Fbtrhc7h0kOd%2Fegk3XFsgQBe3buRRpwKBMk%2Fimg.png)
+
+***
+
 ## [[CPS-1] 에어리어 88 - 한글 패치 v1.0](https://dsno.tistory.com/4198)
 
 ![에어리어 88](https://img1.daumcdn.net/thumb/R1280x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdn%2FcuFwgG%2FbtrhdwuO5GZ%2FJouAnwAZUlcfLlQLJmNL41%2Fimg.png)
@@ -34,3 +46,4 @@ ar_18.7c (0x9336db6a)|arka_18.7c (0xb1f8c0be)|arkb_18.7c (0x8fd8f843)
 ar_39.9h (0x9b8e1363)|arka_39.9h (0xea9d99c5)|arkb_39.9h (0xbd3a33a8)
 ar_33.9f (0x3968f4b5)|arka_33.9f (0x04873733)|arkb_33.9f (0x1ff1031f)
 
+***
