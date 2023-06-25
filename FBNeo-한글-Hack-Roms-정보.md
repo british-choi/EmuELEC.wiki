@@ -4,21 +4,112 @@
 ## [[Irem M92] 야구격투 리그맨 - 한글 패치 v1.00](https://dsno.tistory.com/3964)
 ![image](https://github.com/british-choi/EmuELEC/assets/64050109/2626251a-afdf-4501-8b16-a42e19091807)
 
+* **leaguemn - Yakyuu Kakutou League-Man (Japan, set 1)**
+* **leaguemk - Yakyuu Kakutou League-Man (Korean Translation)**
+
+leaguemn (CRC) | leaguemk (CRC)
+------|-------
+a1_-h0-.ic34 (0x47c54204)|a1_-h0-k.ic34 (0x0707e8e0)
+a1_-l0-.ic31 (0x1d062c82)|a1_-l0-k.ic31 (0x898652c7)
+a1_-h1-.ic33 (0x3ce2aab5)|a1_-h1-k.ic33 (0x51c3c8ca)
+a1_-l1-.ic32 (0x116d9bcc)|a1_-l1-k.ic32 (0x6b7ab60b)
+lh534k0c.ic9 (0x314a0c6d)|lh534k0ck.ic9 (0x347bef8a)
+lh534k0e.ic10 (0xdc31675b)|lh534k0ek.ic10 (0xb2413b78)
+lh534k0f.ic11 (0xe15d8bfb)|lh534k0fk.ic11 (0xbd7f3055)
+lh534k0g.ic12 (0x888d71a3)|lh534k0gk.ic12 (0xcb394021)
+lh538393.ic42 (0x26cdd224)|lh538393k.ic42 (0xb005fc63)
+lh538394.ic43 (0x4bbe94fa)|lh538394k.ic43 (0x73154a63)
+lh538395.ic44 (0x2a533b5e)|lh538395k.ic44 (0x774c697b)
+lh538396.ic45 (0x863a66fa)|lh538396k.ic45 (0xbbc34e51)
+
 ***
-## [[Psikyo 1st Generation] 전국 에이스 - 한글 패치 v1.00](https://dsno.tistory.com/1195)
+## [[Psikyo 1st Generation] 전국 에이스 - 한글 패치 v0.94](https://dsno.tistory.com/1195)
 ![image](https://github.com/british-choi/EmuELEC/assets/64050109/4500b879-8ace-4637-b956-68bdaeafc1da)
+
+* **sngkace - Sengoku Ace (Japan, set 1)**
+* **sngkacek - Sengoku Ace (Korean Translation)**
+
+sngkace (CRC) | sngkacek (CRC)
+------|-------
+1-u127.bin (0x6c45b2f8)|1-u127k.bin (0xf78906ff)
+2-u126.bin (0x845a6760)|2-u126k.bin (0xe5a51908)
+u14.bin (0x00a546cb)|u14k.bin (0x460c0b15)
+u35.bin (0xc4ca0164)|u35k.bin (0x6eb5b9c6)
 
 ***
 ## [[CPS-2] 던전스 & 드래곤스 : 섀도우 오버 미스타라 - 한글 패치 v1.01](https://dsno.tistory.com/1132)
 ![image](https://github.com/british-choi/EmuELEC/assets/64050109/791c392c-a255-4bca-b558-aa9b6b606eff)
 
+* **ddsoma - Dungeons & Dragons - shadow over mystara (960619 Asia)**
+* **ddsomk - Dungeons & Dragons - shadow over mystara (960619 Korean Translation)**
+
+ddsoma (CRC) | ddsomk (CRC)
+------|-------
+dd2a.03g (0x0b4fec22)|dd2k.03g (0xe89d22e3)
+dd2a.04g (0x055b7019)|dd2k.04g (0x9a44d69c)
+dd2.06g (0xc26b5e55)|dd2k.06g (0x7f7ded68)
+dd2.09 (0x5f86279f)|dd2k.09 (0x62f76683)
+dd2.10 (0xad954c26)|dd2k.10 (0xdf5efd28)
+dd2.13m (0xa46b4e6e)|dd2k.13m (0x9da53675)
+dd2.15m (0xd5fc50fc)|dd2k.15m (0x78a5c30f)
+dd2.17m (0x837c0867)|dd2k.17m (0x7289bac1)
+dd2.19m (0xbb0ec21c)|dd2k.19m (0xe23746e8)
+dd2.14m (0x6d824ce2)|dd2k.14m (0x75b8fd5d)
+dd2.16m (0x79682ae5)|dd2k.16m (0x9187a205)
+dd2.18m (0xacddd149)|dd2k.18m (0x7e4fad8a)
+dd2.20m (0x117fb0c0)|dd2k.20m (0x2d5bb55c)
+
+* **ddsomud - Dungeons & Dragons - shadow over mystara (960619 USA Phoenix Edition)**
+* **ddsomkd - Dungeons & Dragons - shadow over mystara (960619 Korean Translation Phoenix Edition)**
+
+ddsomud (CRC) | ddsomkd (CRC)
+------|-------
+dd2ud.03g (0x816f695a)|dd2kd.03g (0x62bda79b)
+dd2ud.04g (0x7cc81c6b)|dd2kd.04g (0x456d0a78)
+dd2.06g (0xc26b5e55)|dd2k.06g (0x7f7ded68)
+dd2.09 (0x5f86279f)|dd2k.09 (0x62f76683)
+dd2d.10 (0x0c172f8f)|dd2kd.10 (0xbae7f102)
+dd2.13m (0xa46b4e6e)|dd2k.13m (0x9da53675)
+dd2.15m (0xd5fc50fc)|dd2k.15m (0x78a5c30f)
+dd2.17m (0x837c0867)|dd2k.17m (0x7289bac1)
+dd2.19m (0xbb0ec21c)|dd2k.19m (0xe23746e8)
+dd2.14m (0x6d824ce2)|dd2k.14m (0x75b8fd5d)
+dd2.16m (0x79682ae5)|dd2k.16m (0x9187a205)
+dd2.18m (0xacddd149)|dd2k.18m (0x7e4fad8a)
+dd2.20m (0x117fb0c0)|dd2k.20m (0x2d5bb55c)
+
 ***
 ## [[Psikyo 1st Generation] 전국 블레이드 - 한글 패치 v1.10](https://dsno.tistory.com/7509)
 ![image](https://github.com/british-choi/EmuELEC/assets/64050109/11e1cfcb-cf44-4cbb-8f8a-9723aa0b057f)
 
+* **tengaij - Sengoku Blade - sengoku Ace episode II (Japan)**
+* **tengaik - Sengoku Blade - Sengoku Ace episode II (Korean Translation)**
+
+tengaij (CRC) | tengaik (CRC)
+------|-------
+2-u40.bin (0xab6fe58a)|2-u40k.bin (0x279f7493)
+3-u41.bin (0x02e42e39)|3-u41k.bin (0x59fe486e)
+u20.bin (0xed42ef73)|u20k.bin (0x934a787a)
+u21.bin (0xefe34eed)|u21k.bin (0x435669ca)
+u34.bin (0x2a2e2eeb)|u34k.bin (0x801fc802)
+
 ***
 ## [[CPS-1] 천지를 먹다 II : 적벽의 전투 [CPS 체인저] - 한글 패치 v1.11](https://dsno.tistory.com/3976)
 ![image](https://github.com/british-choi/EmuELEC/assets/64050109/20e361cf-fe57-4d73-bbc1-9a8b751f53bc)
+
+* **wofch - Tenchi wo Kurau II - Sekiheki no Tatakai (CPS Changer, 921031 Japan)**
+* **wofchk - Tenchi wo Kurau II - Sekiheki no Tatakai (CPS Changer, 921031 Korean Translation)**
+* **wofchu - Tenchi wo Kurau II - Sekiheki no Tatakai (CPS Changer, 921031 Japan, Unlock Ura Mode)**
+* **wofchku - Tenchi wo Kurau II - Sekiheki no Tatakai (CPS Changer, 921031 Korean Translation, Unlock Ura Mode)**
+
+wofch (CRC) | wofchk (CRC) | wofchu (CRC) | wofchku (CRC)
+------|-------|-------|-------
+tk2=ch=_23.8f (0x4e0b8dee)|tk2k=ch=_23.8f (0x65fd9fb8)|tk2u=ch=_23.8f (0x2bce786a)|tk2ku=ch=_23.8f (0x00386a3c)
+tk2=ch=_22.7f (0xd0937a8d)|tk2k=ch=_22.7f (0x183097c0)|tk2u=ch=_22.7f (0xd2e9d914)|tk2ku=ch=_22.7f (0x1a4a3459)
+tk2=ch=_05.7a (0xe4a44d53)|tk2k=ch=_05.7a (0xab51fe6e)| |tk2k=ch=_05.7a (0xab51fe6e)
+tk2=ch=_06.8a (0x58066ba8)|tk2k=ch=_06.8a (0xa52dd9e6)| |tk2k=ch=_06.8a (0xa52dd9e6)
+tk2=ch=_07.9a (0xcc9006c9)|tk2k=ch=_07.9a (0x8a9cb75e)| |tk2k=ch=_07.9a (0x8a9cb75e)
+tk2=ch=_08.10a (0xd4a19a02)|tk2k=ch=_08.10a (0x352f9fbb)| |tk2k=ch=_08.10a (0x352f9fbb)
 
 ***
 ## [[CPS-1] 천지를 먹다 II : 적벽의 전투 - 한글 패치 v1.01](https://dsno.tistory.com/3975)
@@ -87,7 +178,7 @@
 
 * area88 롬 - Area 88 (Japan)
 
-area88.zip(CRC) | area88ka.zip(CRC) | area88kb.zip(CRC)
+area88 (CRC) | area88ka (CRC) | area88kb (CRC)
 ------|-------|------
 ar_36.12f (0x65030392)|ark_36.12f (0xfdf943f8)|ark_36.12f (0xfdf943f8)
 ar_42.12h (0xc48170de)|ark_42.12h (0x12d6b949)|ark_42.12h (0x12d6b949)
