@@ -291,6 +291,33 @@ avp.20m (0xe4798d1a)|avpk.20m (0x58f7d1ee)
 ## [[CPS-1] 파이널 파이트 - 한글 패치 v1.0](https://dsno.tistory.com/4203)
 ![image](https://github.com/british-choi/EmuELEC/assets/64050109/8cc7b5ab-3d29-4e8c-b605-eaf4900597d3)
 
+* **ffightj4 - Final Fight (900613 Japan)**
+* **ffightk4 - Final Fight (900613 Korean Translation)**
+
+ffightj4 (CRC) | ffightk4 (CRC)
+------|-------
+ff_37.13f (0xdba5a476)|ffk_37.13f (0x0144e630)
+ffj_43.13h (0xfbeca028)|ffk_43.13h (0x793b4caf)
+ff_10.5b (0x624a924a)|ffk_10.5b (0xaef14517)
+ff_02.5a (0x5d91f694)|ffk_02.5a (0xaf04aff3)
+ff_14.10b (0x0a2e9101)|ffk_14.10b (0x401628be)
+ff_06.10a (0x1c18f042)|ffk_06.10a (0xa70601f2)
+ff_25.7e (0x6e8181ea)|ffk_25.7e (0xa23a56b7)
+ff_18.7c (0xb19ede59)|ffk_18.7c (0x430b873e)
+ffj_39.9h (0x9416b477)|ffk_39.9h (0xde2e0dc8)
+ff_33.9f (0x7369fa07)|ffk_33.9f (0xc8770bb7)
+
+* **ffightae - Final Fight 30th Anniversary Edition**
+* **ffightaek - Final Fight 30th Anniversary Edition (Korean Translation)**
+
+ffightae (CRC) | ffightaek (CRC)
+------|-------
+ff-23m.8h (0x86def74f)|ffk-23m.8h (0x5fef82dd)
+ff-5m.7a (0x91a909bd)|ffk-5m.7a (0x99781f70)
+ff-7m.9a (0x89f8b4cd)|ffk-7m.9a (0x898726d4)
+ff-1m.3a (0xd5469303)|ffk-1m.3a (0xdd9785ce)
+ff-3m.5a (0x0c6302bf)|ffk-3m.5a (0x0c1c90a6)
+
 ***
 ## [[CPS-1] 스트라이더 비룡 - 한글 패치 v1.0](https://dsno.tistory.com/4202)
 ![image](https://github.com/british-choi/EmuELEC/assets/64050109/08539cf6-040d-4bbc-b739-a474b43182c5)
