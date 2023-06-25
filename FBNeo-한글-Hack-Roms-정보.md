@@ -322,17 +322,95 @@ ff-3m.5a (0x0c6302bf)|ffk-3m.5a (0x0c1c90a6)
 ## [[CPS-1] 스트라이더 비룡 - 한글 패치 v1.0](https://dsno.tistory.com/4202)
 ![image](https://github.com/british-choi/EmuELEC/assets/64050109/08539cf6-040d-4bbc-b739-a474b43182c5)
 
+* **striderj - Strider Hiryu (Japan)**
+* **striderk - Strider Hiryu (Korean Translation)**
+
+striderj (CRC) | striderk (CRC)
+------|-------
+sth_36.12f (0x53c7b006)|sthk_36.12f (0x81928ddd)
+sth_42.12h (0x4037f65f)|sthk_42.12h (0x52c23218)
+sth_10.5b (0xdf3dd3bc)|sthk_10.5b (0xaf00a9b9)
+sth_02.5a (0xc75f9ea0)|sthk_02.5a (0x103497e2)
+sth_14.10b (0x6c03e19d)|sthk_14.10b (0x4ebd5d3d)
+sth_06.10a (0xd84f5478)|sthk_06.10a (0xf270f2bc)
+sth_25.7e (0x921e506a)|sthk_25.7e (0x75eb8837)
+sth_18.7c (0x5b318956)|sthk_18.7c (0x8f64e7c3)
+sth_39.9h (0x9321d6aa)|sthk_39.9h (0xed440709)
+sth_33.9f (0xb47ddfc7)|sthk_33.9f (0x288e8a0b)
+sth_11.7b (0x2484f241)|sthk_11.7b (0x37538690)
+sth_03.7a (0xaaa07245)|sthk_03.7a (0x68bf93b1)
+sth_15.11b (0xe415d943)|sthk_15.11b (0xa36d5e5f)
+sth_07.11a (0x97d072d2)|sthk_07.11a (0x1c903837)
+sth_26.8e (0x0ebfcb02)|sthk_26.8e (0x23a87d6c)
+sth_19.8c (0x257ce683)|sthk_19.8c (0xb0b71658)
+sth_28.10e (0x98ac8cd1)|sthk_28.10e (0x0863374a)
+sth_21.10c (0x538d9423)|sthk_21.10c (0xc8acbfdc)
+
 ***
 ## [[CPS-1] 대마계촌 - 한글 패치 v1.0](https://dsno.tistory.com/4201)
 ![image](https://github.com/british-choi/EmuELEC/assets/64050109/9fa9bc1e-638f-4661-848e-42bf7adaedfa)
+
+* **daimakai - Dai Makai-Mura (Japan)**
+* **daimakaik - Dai Makai-Mura (Korean Translation)**
+
+daimakai (CRC) | daimakaik (CRC)
+------|-------
+dmj_38.12f (0x82fd1798)|dmk_38.12f (0xc970babe)
+dmj_39.12h (0x35366ccc)|dmk_39.12h (0x5441a3e1)
+dmj_40.13f (0xa17c170a)|dmk_40.13f (0x0d559369)
+dmj_41.13h (0x6af0b391)|dmk_41.13h (0x9a5eae6f)
+dm_02.4b (0x8b98dc48)|dmk_02.4b (0x9b7a9e4d)
+dm_01.4a (0x80896c33)|dmk_01.4a (0xebc2dfb2)
+dm_10.9b (0xc2e7d9ef)|dmk_10.9b (0xb8dafc20)
+dm_09.9a (0xc9c4afa5)|dmk_09.9a (0xb3f98a6a)
+dm_18.5e (0x1aa0db99)|dmk_18.5e (0x0a42999c)
+dm_17.5c (0xdc6ed8ad)|dmk_17.5c (0xb7256b2c)
+dm_30.8h (0xd9d3f8bd)|dmk_30.8h (0xa3eedd72)
+dm_29.8f (0x49a48796)|dmk_29.8f (0x3399a259)
+dm_06.7b (0xae24bb19)|dmk_06.7b (0xa156a133)
+dm_05.7a (0xd34e271a)|dmk_05.7a (0xaf5235c1)
+dm_14.11b (0x3f70dd37)|dmk_14.11b (0x973eece6)
+dm_13.11a (0x7e69e2e6)|dmk_13.11a (0x03824bc9)
+dm_22.8e (0x37c9b6c6)|dmk_22.8e (0x7c0ea715)
+dm_21.8c (0x2f1345b4)|dmk_21.8c (0xd3c0ca93)
+dm_26.10e (0x3c2a212a)|dmk_26.10e (0x2379a091)
+dm_25.10c (0x889aac05)|dmk_25.10c (0x2ec40b73)
 
 ***
 ## [[CPS-1] 더 킹 오브 드래곤즈 - 한글 패치 v1.0](https://dsno.tistory.com/4200)
 ![image](https://github.com/british-choi/EmuELEC/assets/64050109/11926f40-4c3d-4b6d-804e-d9b7ca55d7d8)
 
+* **kodj - The King of Dragons (Japan 910805, B-Board 90629B-3)**
+* **kodk - The King of Dragons (Korean Translation 910805, B-Board 90629B-3)**
+
+kodj (CRC) | kodk (CRC)
+------|-------
+kdj_30a.11e (0xebc788ad)|kdk_30a.11e (0xdccccf4f)
+kdj_37a.11f (0xe55c3529)|kdk_37a.11f (0x1cb9a149)
+kdj_31a.12e (0xc710d722)|kdk_31a.12e (0x622dd533)
+kdj_38a.12f (0x57d6ed3a)|kdk_38a.12f (0x4cb36b59)
+kd_33.6f (0x9bd7ad4b)|kdk_33.6f (0x260f5607)
+kd_15.8c (0x113358f3)|kdk_15.8c (0x2cd36c2a)
+kd_17.10c (0x38853c44)|kdk_17.10c (0xbee4e3ab)
+kd_14.7c (0x9ef36604)|kdk_14.7c (0xa31352dd)
+kd_16.9c (0x402b9b4f)|kdk_16.9c (0xc64a44a0)
+
 ***
-## [[CPS-1] [CPS-1] 캡틴 코만도 - 한글 패치 v1.0](https://dsno.tistory.com/4199)
+## [[CPS-1] 캡틴 코만도 - 한글 패치 v1.0](https://dsno.tistory.com/4199)
 ![캡틴 코만도](https://img1.daumcdn.net/thumb/R1280x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdn%2F5h7Z3%2Fbtrhc7h0kOd%2Fegk3XFsgQBe3buRRpwKBMk%2Fimg.png)
+
+* **captcommj - Captain Commando (911202 Japan)**
+* **captcommk - Captain Commando (911202 Korean Translation)**
+
+captcommj (CRC) | captcommk (CRC)
+------|-------
+ccj_22f.7f (0x0fd34195)|cck_22f.7f (0x216fe8e9)
+ccj_24f.9e (0x3a794f25)|cck_24f.9e (0x6856b740)
+ccj_28f.9f (0xfc3c2906)|cck_28f.9f (0xb5ec9706)
+cc_05.7a (0x28718bed)|cck_05.7a (0x3c7b514c)
+cc_06.8a (0xd4acc53a)|cck_06.8a (0xdbcf6c0e)
+cc_07.9a (0x0c69f151)|cck_07.9a (0x18632bf0)
+cc_08.10a (0x1f9ebb97)|cck_08.10a (0x10fd12a3)
 
 ***
 ## [[CPS-1] 에어리어 88 - 한글 패치 v1.0](https://dsno.tistory.com/4198)
