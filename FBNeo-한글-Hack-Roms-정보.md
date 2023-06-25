@@ -5,6 +5,22 @@ EmuELEC에 탑재된 fbneo core는 rom파일 이름 및 zip 파일 내의 각 �
 한글 패치를 직접 하신 분은 아래의 내용을 이해할 수 있으리라 생각되므로 사용법에 대한 설명은 생략합니다.
 
 ***
+## [[Irem M92] 후크 - 한글 패치 v1.00](https://dsno.tistory.com/1197)
+![image](https://github.com/british-choi/EmuELEC/assets/64050109/07841063-a26f-48da-b535-de35ec9b7168)
+
+* **hook - Hook (World)**
+* **hookk - Hook (Korean Translation)**
+
+hook (CRC) | hookk (CRC)
+------|-------
+hook_-h0-d.ic25 (0x40189ff6)|hook_-h0-k.ic25 (0xfd07a242)
+hook_-l0-d.ic38 (0x14567690)|hook_-l0-k.ic38 (0x95200fad)
+hook_-c0-.ic4 (0xdec63dcf)|hook_-c0-k.ic4 (0xeda80f88)
+hook_-c1-.ic3 (0xe4eb0b92)|hook_-c1-k.ic3 (0xcd4896f8)
+hook_-c2-.ic2 (0xa52b320b)|hook_-c2-k.ic2 (0xe1dc2199)
+hook_-c3-.ic1 (0x7ef67731)|hook_-c3-k.ic1 (0x1ced76e5)
+
+***
 ## [[Irem M92] 야구격투 리그맨 - 한글 패치 v1.00](https://dsno.tistory.com/3964)
 ![image](https://github.com/british-choi/EmuELEC/assets/64050109/2626251a-afdf-4501-8b16-a42e19091807)
 
