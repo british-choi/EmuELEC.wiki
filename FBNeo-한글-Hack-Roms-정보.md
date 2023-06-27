@@ -433,7 +433,9 @@ cc_08.10a (0x1f9ebb97)|cck_08.10a (0x10fd12a3)
 ![에어리어 88](https://img1.daumcdn.net/thumb/R1280x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdn%2FcuFwgG%2FbtrhdwuO5GZ%2FJouAnwAZUlcfLlQLJmNL41%2Fimg.png)
 ![지옥의 외인부대](https://img1.daumcdn.net/thumb/R1280x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdn%2FbMzEGu%2FbtrhdlfXwN9%2FKpdkmq12vXYFCLVq5YAk7K%2Fimg.png)
 
-* area88 롬 - Area 88 (Japan)
+* **area88 - Area 88 (Japan)**
+* **area88ka - Area 88 (Korean Translation, Type A)**
+* **area88kb - Area 88 (Korean Translation, Type B)**
 
 area88 (CRC) | area88ka (CRC) | area88kb (CRC)
 ------|-------|------
@@ -463,3 +465,46 @@ ar_39.9h (0x9b8e1363)|arka_39.9h (0xea9d99c5)|arkb_39.9h (0xbd3a33a8)
 ar_33.9f (0x3968f4b5)|arka_33.9f (0x04873733)|arkb_33.9f (0x1ff1031f)
 
 ***
+## [[CPS-1] 더 퍼니셔 - 한글 패치 v1.0](https://dsno.tistory.com/3977)
+![image](https://github.com/british-choi/EmuELEC/assets/64050109/e304f168-56a4-42d2-b955-651ad25c0fc9)
+
+* **punisherj - The Punisher (930422 Japan)**
+* **punisherk - The Punisher (930422 Korean Translation)**
+
+punisherj (CRC) | punisherk (CRC)
+------|-------
+psj_22.7f(0xe01036bc)|psk_22.7f(0x06b27d76)
+ps_01.3a(0x77b7ccab)|psk_01.3a(0xd3ab3ef8)
+ps_02.4a(0x0122720b)|psk_02.4a(0x2c8286ea)
+ps_03.5a(0x64fa58d4)|psk_03.5a(0xc0e6aa87)
+ps_04.6a(0x60da42c8)|psk_04.6a(0x4d7ab629)
+
+***
+## [[CPS-1] 나이츠 오브 더 라운드 - 한글 패치 v1.0](https://dsno.tistory.com/3974)
+![image](https://github.com/british-choi/EmuELEC/assets/64050109/575e18be-77f3-4f3c-9aee-02fcc16a7231)
+
+* **knightsj - Knights of the Round (911127 Japan, B-Board 91634B-2)**
+* **knightsk - Knights of the Round (911127 Korean Translation, B-Board 91634B-2)**
+
+knightsj (CRC) | knightsk (CRC)
+------|-------
+kr_23j.8f(0xeae7417f)|krk_23.8f(0x165868ca)
+kr_05.7a(0x1f4298d2)|krk_05.7a(0xd3844920)
+kr_06.8a(0x37fa8751)|krk_06.8a(0x492f65a7)
+kr_07.9a(0x0200bc3d)|krk_07.9a(0xcec66dcf)
+kr_08.10a(0x0bb2b4e7)|krk_08.10a(0x75675611)
+
+***
+## [[CPS-1] 스트리트 파이터 제로 - 한글 패치 v1.0](https://dsno.tistory.com/3973)
+![image](https://github.com/british-choi/EmuELEC/assets/64050109/1c06fd5b-cc8c-4069-8c55-2d93a24a8197)
+
+* **sfzch - Street Fighter Zero (CPS Changer, 951020 Japan)**
+* **sfzchk - Street Fighter Zero (CPS Changer, 951020 Korean Translation)**
+
+sfzch (CRC) | sfzchk (CRC)
+------|-------
+sfzch23(0x1140743f)|sfzchk23(0x827e7b8f)
+sfz_14.7c(0x09038c81)|sfzk_14.7c(0x95e0cf7e)
+sfz_15.8c(0x1aa17391)|sfzk_15.8c(0xb3dea987)
+sfz_16.9c(0x19a5abd6)|sfzk_16.9c(0x323b32ca)
+sfz_17.10c(0x248b3b73)|sfzk_17.10c(0x9b3c2d26)
