@@ -508,3 +508,65 @@ sfz_14.7c(0x09038c81)|sfzk_14.7c(0x95e0cf7e)
 sfz_15.8c(0x1aa17391)|sfzk_15.8c(0xb3dea987)
 sfz_16.9c(0x19a5abd6)|sfzk_16.9c(0x323b32ca)
 sfz_17.10c(0x248b3b73)|sfzk_17.10c(0x9b3c2d26)
+
+***
+## [[CPS-2] 스트리트 파이터 제로 2 알파 - 한글 패치 v1.02](https://dsno.tistory.com/3972)
+![image](https://github.com/british-choi/EmuELEC/assets/64050109/8dbcf3e7-4a9a-4473-826b-a37e5dcd056e)
+
+* **sfz2alj - Street Fighter Zero 2 Alpha (960805 Japan)**
+* **sfz2alk - Street Fighter Zero 2 Alpha (960805 Korean Translation)**
+
+sfz2alj (CRC) | sfz2alk (CRC)
+------|-------
+szaj.03a (0xa3802fe3)|szak.03a (0x3b795a57)
+szaj.04a (0xe7ca87c7)|szak.04a (0x75fa7bc8)
+szaj.05a (0xc88ebf88)|szak.05a (0xd2cb29fa)
+sza.13m (0x4d1f1f22)|szak.13m (0x10ef2d2b)
+sza.15m (0x19cea680)|szak.15m (0xfcc1f004)
+sza.17m (0xe01b4588)|szak.17m (0xe364b775)
+sza.19m (0x0feeda64)|szak.19m (0xea68b6a9)
+
+***
+## [[CPS-2] 스트리트 파이터 제로 2 - 한글 패치 v1.02](https://dsno.tistory.com/3971)
+![image](https://github.com/british-choi/EmuELEC/assets/64050109/bed97243-32c4-416c-94d8-6457343c6856)
+
+* **sfz2j - Street Fighter Zero 2 (960430 Japan)**
+* **sfz2k - Street Fighter Zero 2 (960430 Korean Translation)**
+
+sfz2j (CRC) | sfz2k (CRC)
+------|-------
+sz2j.03b (0x3e1e2e85)|sz2k.03b (0xe46526a9)
+sz2j.04b (0xf53d6c45)|sz2k.04b (0x8ad8c4c5)
+sz2j.07b (0x6352f038)|sz2k.07b (0x515ceb77)
+sz2.13m (0x4d1f1f22)|sz2k.13m (0x10ef2d2b)
+sz2.15m (0x19cea680)|sz2k.15m (0xfcc1f004)
+sz2.17m (0xe01b4588)|sz2k.17m (0xe364b775)
+sz2.19m (0x0feeda64)|sz2k.19m (0xea68b6a9)
+
+***
+## [[Irem M92] 언더커버 캅스 - 한글 패치 v1.0](https://dsno.tistory.com/3970)
+![image](https://github.com/british-choi/EmuELEC/assets/64050109/b758761a-2404-47ca-8c86-1079892c6d25)
+
+* **uccopsj - Undercover Cops (Japan)**
+* **uccopsk - Undercover Cops (Korean Translation)**
+
+uccopsj (CRC) | uccopsk (CRC)
+------|-------
+uc_h1_a.ic27 (0x83f78dea)|uck_h1_a.ic27 (0x891c0678)
+uc_l1_a.ic38 (0x19628280)|uck_l1_a.ic38 (0x77beea06)
+uc_c0.ic26 (0x6a419a36)|uck_c0.ic26 (0xdc672f1b)
+uc_c1.ic25 (0xd703ecc7)|uck_c1.ic25 (0xbb73ca75)
+
+***
+## [[NeoGeo] 더 킹 오브 파이터즈 시리즈 한글 패치](https://dsno.tistory.com/3965)
+![image](https://github.com/british-choi/EmuELEC/assets/64050109/c1a3c15d-eb0b-45e9-b187-525a811b8728)
+
+### 확인중
+
+* **kof2000n - The King of Fighters 2000 (not encrypted)**
+* **kof94 - The King of Fighters '94 (NGM-055 ~ NGH-055)**
+* **kof95h - The King of Fighters '95 (NGH-084)**
+* **kof96 - The King of Fighters '96 (NGM-214)**
+* **kof97 - The King of Fighters '97 (NGM-2320)**
+* **kof98h - The King of Fighters '98 - The Slugfest / King of Fighters '98 - Dream Match Never Ends (NGH-2420)**
+* **kof99ka - The King of Fighters '99 - Millennium Battle (Korean release, non-encrypted program)**
