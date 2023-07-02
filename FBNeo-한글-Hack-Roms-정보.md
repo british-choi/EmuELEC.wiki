@@ -1,8 +1,38 @@
-## EmuELEC 사용자를 위한 FBNeo 한글 패치 정보 (2023-06-25)
+## EmuELEC 사용자를 위한 FBNeo 한글 패치 정보 (2023-07-02)
 FBNeo core 는 1.0.0.3이 개발 중이며, 거의 매일 update가 진행중입니다. core 버전에 맞는 romset으로 구동시켜야 정상적인 동작이 가능합니다.  
 EmuELEC에 탑재된 fbneo core는 rom파일 이름 및 zip 파일 내의 각 파일에 대한 이름과 CRC를 check하여 완벽하게 일치하는 경우에만 실행됩니다.  
 한글 패치는 fbneo 개발진에 의해 rom 파일 이름이나 구성이 정의되지 않아 별도의 정의가 필요하며, 아래 정보들은 EmuELEC의 fbneo core에 적용된 파일명 및 CRC를 확인할 수 있도록 해 놓은 자료들 입니다.  
 한글 패치를 직접 하신 분은 아래의 내용을 이해할 수 있으리라 생각되므로 사용법에 대한 설명은 생략합니다.
+
+***
+## [[CPS-1] 원더 3 - 한글 패치](https://dsno.tistory.com/1208)
+![image](https://github.com/british-choi/EmuELEC/assets/64050109/99f8a39d-bdc1-48a8-af53-4fddd3c8b29b)
+
+* **wonder3 - Wonder 3 (910520 Japan)**
+* **wonder3k - Wonder 3 (910520 Korean Translation)**
+
+wonder3 (CRC) | wonder3k (CRC)
+------|-------
+rtj_36.12f (0xe3741247)|rtk_36.12f (0x4108a93d)
+rtj_42.12h (0xb4baa117)|rtk_42.12h (0x8ded6817)	
+rtj_35.11f (0xe72f9ea3)|rtk_35.11f (0xf14e0139)
+rtj_41.11h (0xa11ee998)|rtk_41.11h (0xa49b75cd)
+rt_10.5b (0xe3f3ff94)|rtk_10.5b (0xbd2e2579)
+rt_02.5a (0xfcffd73c)|rtk_02.5a (0x9b60e0a3)
+rt_14.10b (0x5c546d9a)|rtk_14.10b (0x28562219)
+rt_06.10a (0xd9650bc4)|rtk_06.10a (0x41e12b00)
+rt_25.7e (0x11b28831)|rtk_25.7e (0x4f6f52dc)
+rt_18.7c (0xce1afb7c)|rtk_18.7c (0xa985cce3)
+rt_39.9h (0xea7ac9ee)|rtk_39.9h (0x9e78866d)
+rt_33.9f (0xd6a99384)|rtk_33.9f (0x4e2db340)
+rt_12.8b (0xe54664cc)|rtk_12.8b (0xc8dd949f)
+rt_04.8a (0x4d7b9a1a)|rtk_04.8a (0xf3e74fe0)
+rt_16.12b (0x37c96cfc)|rtk_16.12b (0x84652367)
+rt_08.12a (0x75f4975b)|rtk_08.12a (0xe4440a80)
+rt_27.9e (0xec6edc0f)|rtk_27.9e (0xf52bf93d)
+rt_20.9c (0x4fe52659)|rtk_20.9c (0x6865c879)
+rt_29.11e (0x8fa77f9f)|rtk_29.11e (0xe3113df5)
+rt_22.11c (0x228a0d4a)|rtk_22.11c (0xaa0780bd)
 
 ***
 ## [[Irem M92] 후크 - 한글 패치 v1.00](https://dsno.tistory.com/1197)
