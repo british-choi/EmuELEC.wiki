@@ -5,7 +5,7 @@ EmuELEC에 탑재된 fbneo core는 rom파일 이름 및 zip 파일 내의 각 �
 한글 패치를 직접 하신 분은 아래의 내용을 이해할 수 있으리라 생각되므로 사용법에 대한 설명은 생략합니다.
 
 ***
-## [[CPS-1] 원더 3 - 한글 패치](https://dsno.tistory.com/1208)
+## [[CPS-1] 원더 3 - 한글 패치 v1.00](https://dsno.tistory.com/1208)
 ![image](https://github.com/british-choi/EmuELEC/assets/64050109/99f8a39d-bdc1-48a8-af53-4fddd3c8b29b)
 
 * **wonder3 - Wonder 3 (910520 Japan)**
