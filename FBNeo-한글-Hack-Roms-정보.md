@@ -5,7 +5,7 @@ EmuELEC에 탑재된 fbneo core는 rom파일 이름 및 zip 파일 내의 각 �
 한글 패치를 직접 하신 분은 아래의 내용을 이해할 수 있으리라 생각되므로 사용법에 대한 설명은 생략합니다.
 
 ***
-## [[CPS-1] 천지를 먹다 II : 적벽의 전투 [CPS 체인저] - 한글 패치 v1.11](https://dsno.tistory.com/3976)
+## [[CPS-1] 천지를 먹다 II : 적벽의 전투 [CPS 체인저] - 한글 패치 v1.20](https://dsno.tistory.com/3976)
 ![image](https://github.com/british-choi/EmuELEC/assets/64050109/20e361cf-fe57-4d73-bbc1-9a8b751f53bc)
 
 * **wofch - Tenchi wo Kurau II - Sekiheki no Tatakai (CPS Changer, 921031 Japan)**
