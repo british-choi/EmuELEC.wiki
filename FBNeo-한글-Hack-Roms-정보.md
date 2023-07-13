@@ -5,6 +5,40 @@ EmuELEC에 탑재된 fbneo core는 rom파일 이름 및 zip 파일 내의 각 �
 한글 패치를 직접 하신 분은 아래의 내용을 이해할 수 있으리라 생각되므로 사용법에 대한 설명은 생략합니다.
 
 ***
+## [[CPS-1] 천지를 먹다 II : 적벽의 전투 [CPS 체인저] - 한글 패치 v1.11](https://dsno.tistory.com/3976)
+![image](https://github.com/british-choi/EmuELEC/assets/64050109/20e361cf-fe57-4d73-bbc1-9a8b751f53bc)
+
+* **wofch - Tenchi wo Kurau II - Sekiheki no Tatakai (CPS Changer, 921031 Japan)**
+* **wofchk - Tenchi wo Kurau II - Sekiheki no Tatakai (CPS Changer, 921031 Korean Translation)**
+* **wofchu - Tenchi wo Kurau II - Sekiheki no Tatakai (CPS Changer, 921031 Japan, Unlock Ura Mode)**
+* **wofchku - Tenchi wo Kurau II - Sekiheki no Tatakai (CPS Changer, 921031 Korean Translation, Unlock Ura Mode)**
+
+wofch (CRC) | wofchk (CRC) | wofchu (CRC) | wofchku (CRC)
+------|-------|-------|-------
+tk2=ch=_23.8f (0x4e0b8dee)|tk2k=ch=_23.8f (0x3da9a19b)|tk2u=ch=_23.8f (0x739a4649)|tk2ku=ch=_23.8f (0x586c541f)
+tk2=ch=_22.7f (0xd0937a8d)|tk2k=ch=_22.7f (0x183097c0)|tk2u=ch=_22.7f (0xd2e9d914)|tk2ku=ch=_22.7f (0x1a4a3459)
+tk2=ch=_05.7a (0xe4a44d53)|tk2k=ch=_05.7a (0xd83780f8)| |tk2k=ch=_05.7a (0xd83780f8)
+tk2=ch=_06.8a (0x58066ba8)|tk2k=ch=_06.8a (0x4b499b49)| |tk2k=ch=_06.8a (0x4b499b49)
+tk2=ch=_07.9a (0xcc9006c9)|tk2k=ch=_07.9a (0x131382f5)| |tk2k=ch=_07.9a (0x131382f5)
+tk2=ch=_08.10a (0xd4a19a02)|tk2k=ch=_08.10a (0x5575812d)| |tk2k=ch=_08.10a (0x5575812d)
+
+***
+## [[CPS-1] 천지를 먹다 II : 적벽의 전투 - 한글 패치 v1.20](https://dsno.tistory.com/3975)
+![image](https://github.com/british-choi/EmuELEC/assets/64050109/116bbbef-2388-4f0a-94d0-3f011e3dc1a4)
+
+* **wofj - Tenchi wo Kurau II - Sekiheki no Tatakai (921031 Japan)**
+* **wofk - Tenchi wo Kurau II - Sekiheki no Tatakai (921031 Korean Translation)**
+
+wofj (CRC) | wofk (CRC)
+------|-------
+tk2j_23c.8f (0x9b215a68)|tk2k_23c.8f (0x6fe5e13d)
+tk2j_22c.7f (0xb74b09ac)|tk2k_22c.7f (0xa3b900c1)
+tk2_05.7a (0xe4a44d53)|tk2k_05.7a (0xd83780f8)
+tk2_06.8a (0x58066ba8)|tk2k_06.8a (0x4b499b49)
+tk2_07.9a (0xd706568e)|tk2k_07.9a (0x0885d2b2)
+tk2_08.10a (0xd4a19a02)|tk2k_08.10a (0x5575812d)
+
+***
 ## [[CPS-1] 원더 3 - 한글 패치 v1.00](https://dsno.tistory.com/1208)
 ![image](https://github.com/british-choi/EmuELEC/assets/64050109/99f8a39d-bdc1-48a8-af53-4fddd3c8b29b)
 
@@ -142,40 +176,6 @@ tengaij (CRC) | tengaik (CRC)
 u20.bin (0xed42ef73)|u20k.bin (0x934a787a)
 u21.bin (0xefe34eed)|u21k.bin (0x435669ca)
 u34.bin (0x2a2e2eeb)|u34k.bin (0x801fc802)
-
-***
-## [[CPS-1] 천지를 먹다 II : 적벽의 전투 [CPS 체인저] - 한글 패치 v1.11](https://dsno.tistory.com/3976)
-![image](https://github.com/british-choi/EmuELEC/assets/64050109/20e361cf-fe57-4d73-bbc1-9a8b751f53bc)
-
-* **wofch - Tenchi wo Kurau II - Sekiheki no Tatakai (CPS Changer, 921031 Japan)**
-* **wofchk - Tenchi wo Kurau II - Sekiheki no Tatakai (CPS Changer, 921031 Korean Translation)**
-* **wofchu - Tenchi wo Kurau II - Sekiheki no Tatakai (CPS Changer, 921031 Japan, Unlock Ura Mode)**
-* **wofchku - Tenchi wo Kurau II - Sekiheki no Tatakai (CPS Changer, 921031 Korean Translation, Unlock Ura Mode)**
-
-wofch (CRC) | wofchk (CRC) | wofchu (CRC) | wofchku (CRC)
-------|-------|-------|-------
-tk2=ch=_23.8f (0x4e0b8dee)|tk2k=ch=_23.8f (0x65fd9fb8)|tk2u=ch=_23.8f (0x2bce786a)|tk2ku=ch=_23.8f (0x00386a3c)
-tk2=ch=_22.7f (0xd0937a8d)|tk2k=ch=_22.7f (0x183097c0)|tk2u=ch=_22.7f (0xd2e9d914)|tk2ku=ch=_22.7f (0x1a4a3459)
-tk2=ch=_05.7a (0xe4a44d53)|tk2k=ch=_05.7a (0xab51fe6e)| |tk2k=ch=_05.7a (0xab51fe6e)
-tk2=ch=_06.8a (0x58066ba8)|tk2k=ch=_06.8a (0xa52dd9e6)| |tk2k=ch=_06.8a (0xa52dd9e6)
-tk2=ch=_07.9a (0xcc9006c9)|tk2k=ch=_07.9a (0x8a9cb75e)| |tk2k=ch=_07.9a (0x8a9cb75e)
-tk2=ch=_08.10a (0xd4a19a02)|tk2k=ch=_08.10a (0x352f9fbb)| |tk2k=ch=_08.10a (0x352f9fbb)
-
-***
-## [[CPS-1] 천지를 먹다 II : 적벽의 전투 - 한글 패치 v1.01](https://dsno.tistory.com/3975)
-![image](https://github.com/british-choi/EmuELEC/assets/64050109/116bbbef-2388-4f0a-94d0-3f011e3dc1a4)
-
-* **wofj - Tenchi wo Kurau II - Sekiheki no Tatakai (921031 Japan)**
-* **wofk - Tenchi wo Kurau II - Sekiheki no Tatakai (921031 Korean Translation)**
-
-wofj (CRC) | wofk (CRC)
-------|-------
-tk2j_23c.8f (0x9b215a68)|tk2k_23c.8f (0x78a63855)
-tk2j_22c.7f (0xb74b09ac)|tk2k_22c.7f (0xa3b900c1)
-tk2_05.7a (0xe4a44d53)|tk2k_05.7a (0x4647e9e8)
-tk2_06.8a (0x58066ba8)|tk2k_06.8a (0x18d6fd4d)
-tk2_07.9a (0xd706568e)|tk2k_07.9a (0x7c1cf09f)
-tk2_08.10a (0xd4a19a02)|tk2k_08.10a (0x88d4bb10)
 
 ***
 ## [[CPS-1] 캐딜락 & 다이노소어 - 한글 패치 v1.00](https://dsno.tistory.com/1148)
@@ -518,11 +518,11 @@ ps_04.6a(0x60da42c8)|psk_04.6a(0x4d7ab629)
 
 knightsj (CRC) | knightsk (CRC)
 ------|-------
-kr_23j.8f(0xeae7417f)|krk_23.8f(0x165868ca)
-kr_05.7a(0x1f4298d2)|krk_05.7a(0xd3844920)
-kr_06.8a(0x37fa8751)|krk_06.8a(0x492f65a7)
-kr_07.9a(0x0200bc3d)|krk_07.9a(0xcec66dcf)
-kr_08.10a(0x0bb2b4e7)|krk_08.10a(0x75675611)
+kr_23j.8f(0xeae7417f)|kr_23k.8f(0x165868ca)
+kr_05.7a(0x1f4298d2)|kr_05k.7a(0xd3844920)
+kr_06.8a(0x37fa8751)|kr_06k.8a(0x492f65a7)
+kr_07.9a(0x0200bc3d)|kr_07k.9a(0xcec66dcf)
+kr_08.10a(0x0bb2b4e7)|kr_08k.10a(0x75675611)
 
 ***
 ## [[CPS-1] 스트리트 파이터 제로 - 한글 패치 v1.0](https://dsno.tistory.com/3973)
@@ -582,10 +582,10 @@ sz2.19m (0x0feeda64)|sz2k.19m (0xea68b6a9)
 
 uccopsj (CRC) | uccopsk (CRC)
 ------|-------
-uc_h1_a.ic27 (0x83f78dea)|uck_h1_a.ic27 (0x891c0678)
-uc_l1_a.ic38 (0x19628280)|uck_l1_a.ic38 (0x77beea06)
-uc_c0.ic26 (0x6a419a36)|uck_c0.ic26 (0xdc672f1b)
-uc_c1.ic25 (0xd703ecc7)|uck_c1.ic25 (0xbb73ca75)
+uc_h1_a.ic27 (0x83f78dea)|uc_h1_k.ic27 (0x891c0678)
+uc_l1_a.ic38 (0x19628280)|uc_l1_k.ic38 (0x77beea06)
+uc_c0.ic26 (0x6a419a36)|uc_c0k.ic26 (0xdc672f1b)
+uc_c1.ic25 (0xd703ecc7)|uc_c1k.ic25 (0xbb73ca75)
 
 ***
 ## [[NeoGeo] 더 킹 오브 파이터즈 시리즈 한글 패치](https://dsno.tistory.com/3965)
