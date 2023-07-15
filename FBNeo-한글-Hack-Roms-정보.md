@@ -5,6 +5,59 @@ EmuELEC에 탑재된 fbneo core는 rom파일 이름 및 zip 파일 내의 각 �
 한글 패치를 직접 하신 분은 아래의 내용을 이해할 수 있으리라 생각되므로 사용법에 대한 설명은 생략합니다.
 
 ***
+## [[CPS-1] 에어리어 88 - 한글 패치 v1.01](https://dsno.tistory.com/4198)
+![에어리어 88](https://img1.daumcdn.net/thumb/R1280x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdn%2FcuFwgG%2FbtrhdwuO5GZ%2FJouAnwAZUlcfLlQLJmNL41%2Fimg.png)
+![지옥의 외인부대](https://img1.daumcdn.net/thumb/R1280x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdn%2FbMzEGu%2FbtrhdlfXwN9%2FKpdkmq12vXYFCLVq5YAk7K%2Fimg.png)
+
+* **area88 - Area 88 (Japan)**
+* **area88ka - Area 88 (Korean Translation, Type A)**
+* **area88kb - Area 88 (Korean Translation, Type B)**
+
+area88 (CRC) | area88ka (CRC) | area88kb (CRC)
+------|-------|------
+ar_36.12f (0x65030392)|ark_36.12f (0xfdf943f8)|ark_36.12f (0xfdf943f8)
+ar_42.12h (0xc48170de)|ark_42.12h (0x12d6b949)|ark_42.12h (0x12d6b949)
+ar_37.13f (0x33e9694b)|ark_37.13f (0xab132921)|ark_37.13f (0xab132921)
+ar_43.13h (0x7cc8fb9e)|ark_43.13h (0xaa9f3209)|ark_43.13h (0xaa9f3209)
+ar_34.10f (0xf6e80386)|ark_34.10f (0x862d6acd)|ark_34.10f (0x862d6acd)
+ar_40.10h (0xbe36c145)|ark_40.10h (0xeedaafc6)|ark_40.10h (0xeedaafc6)
+ar_35.11f (0x86d98ff3)|ark_35.11f (0x55469d7f)|ark_35.11f (0x55469d7f)
+ar_41.11h (0x758893d3)|ark_41.11h (0xfea09ed5)|ark_41.11h (0xfea09ed5)
+ar_09.4b (0xdb9376f8)|arka_09.4b (0x1312e2bc)|arkb_09.4b (0x1312e2bc)
+ar_01.4a (0x392151b4)|arka_01.4a (0xc2c5e0e4)|arkb_01.4a (0xc2c5e0e4)
+ar_13.9b (0x81436481)|arka_13.9b (0x7e7b1a9e)|arkb_13.9b (0x7e7b1a9e)
+ar_05.9a (0xe246ed9f)|arka_05.9a (0x270b5d8b)|arkb_05.9a (0x270b5d8b)
+ar_24.5e (0x9cd6e2a3)|arka_24.5e (0x545776e7)|arkb_24.5e (0x545776e7)
+ar_17.5c (0x0b8e0df4)|arka_17.5c (0xf06abca4)|arkb_17.5c (0xf06abca4)
+ar_38.8h (0x8b9e75b9)|arka_38.8h (0x74a60ba6)|arkb_38.8h (0x74a60ba6)
+ar_32.8f (0xdb6acdcf)|arka_32.8f (0x1e277ddb)|arkb_32.8f (0x1e277ddb)
+ar_10.5b (0x4219b622)|arka_10.5b (0xcae95f23)|arkb_10.5b (0x4bf765fe)
+ar_02.5a (0xbac5dec5)|arka_02.5a (0x372cb9ba)|arkb_02.5a (0xbccaad4c)
+ar_14.10b (0xe6bae179)|arka_14.10b (0xb64f66ac)|arkb_14.10b (0xa2cf621b)
+ar_06.10a (0xc8f04223)|arka_06.10a (0x424f6874)|arkb_06.10a (0x8f079805)
+ar_25.7e (0x15ccf981)|arka_25.7e (0x6be261bd)|arkb_25.7e (0x10a179bf)
+ar_18.7c (0x9336db6a)|arka_18.7c (0xb1f8c0be)|arkb_18.7c (0x8fd8f843)
+ar_39.9h (0x9b8e1363)|arka_39.9h (0xea9d99c5)|arkb_39.9h (0xbd3a33a8)
+ar_33.9f (0x3968f4b5)|arka_33.9f (0x04873733)|arkb_33.9f (0x1ff1031f)
+
+***
+## [[CPS-1] 캐딜락 & 다이노소어 - 한글 패치 v1.01](https://dsno.tistory.com/1148)
+![image](https://github.com/british-choi/EmuELEC/assets/64050109/b1e7b862-7ef5-4dea-a6c4-4989feb68bcb)
+
+* **dinoa - Cadillacs & Dinosaurs (930223 Asia TW)**
+* **dinok - Cadillacs & Dinosaurs (930223 Korean Translation)**
+
+dinoa (CRC) | dinok (CRC)
+------|-------
+cdt_23.8f (0xf477f7a0)|cdk_23.8f (0xaf7439b1)
+cdt_22.7f (0x1e534ca5)|cdk_22.7f (0xc72930bc)
+cdt_21.6f (0x74b04329)|cdk_21.6f (0x7a7a0517)
+cd-1m.3a (0x8da4f917)|cdk-1m.3a (0x2403ca3a)
+cd-3m.5a (0x6c40f603)|cdk-3m.5a (0x39728396)
+cd-2m.4a (0x09c8fc2d)|cdk-2m.4a (0xa06fcf00)
+cd-4m.6a (0x637ff38f)|cdk-4m.6a (0x364d861a)
+
+***
 ## [[CPS-1] 천지를 먹다 II : 적벽의 전투 [CPS 체인저] - 한글 패치 v1.20](https://dsno.tistory.com/3976)
 ![image](https://github.com/british-choi/EmuELEC/assets/64050109/20e361cf-fe57-4d73-bbc1-9a8b751f53bc)
 
@@ -176,23 +229,6 @@ tengaij (CRC) | tengaik (CRC)
 u20.bin (0xed42ef73)|u20k.bin (0x934a787a)
 u21.bin (0xefe34eed)|u21k.bin (0x435669ca)
 u34.bin (0x2a2e2eeb)|u34k.bin (0x801fc802)
-
-***
-## [[CPS-1] 캐딜락 & 다이노소어 - 한글 패치 v1.00](https://dsno.tistory.com/1148)
-![image](https://github.com/british-choi/EmuELEC/assets/64050109/b1e7b862-7ef5-4dea-a6c4-4989feb68bcb)
-
-* **dinoa - Cadillacs & Dinosaurs (930223 Asia TW)**
-* **dinok - Cadillacs & Dinosaurs (930223 Korean Translation)**
-
-dinoa (CRC) | dinok (CRC)
-------|-------
-cdt_23.8f (0xf477f7a0)|cdk_23.8f (0xaf7439b1)
-cdt_22.7f (0x1e534ca5)|cdk_22.7f (0xc72930bc)
-cdt_21.6f (0x74b04329)|cdk_21.6f (0x7a7a0517)
-cd-1m.3a (0x8da4f917)|cdk-1m.3a (0xe06c4799)
-cd-3m.5a (0x6c40f603)|cdk-3m.5a (0x7a6114e3)
-cd-2m.4a (0x09c8fc2d)|cdk-2m.4a (0x640042a3)
-cd-4m.6a (0x637ff38f)|cdk-4m.6a (0x755e116f)
 
 ***
 ## [[CPS-2] 파이널 파이트 - 한글 패치 v1.00](https://dsno.tistory.com/1134)
@@ -457,42 +493,6 @@ cc_05.7a (0x28718bed)|cck_05.7a (0x3c7b514c)
 cc_06.8a (0xd4acc53a)|cck_06.8a (0xdbcf6c0e)
 cc_07.9a (0x0c69f151)|cck_07.9a (0x18632bf0)
 cc_08.10a (0x1f9ebb97)|cck_08.10a (0x10fd12a3)
-
-***
-## [[CPS-1] 에어리어 88 - 한글 패치 v1.0](https://dsno.tistory.com/4198)
-![에어리어 88](https://img1.daumcdn.net/thumb/R1280x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdn%2FcuFwgG%2FbtrhdwuO5GZ%2FJouAnwAZUlcfLlQLJmNL41%2Fimg.png)
-![지옥의 외인부대](https://img1.daumcdn.net/thumb/R1280x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdn%2FbMzEGu%2FbtrhdlfXwN9%2FKpdkmq12vXYFCLVq5YAk7K%2Fimg.png)
-
-* **area88 - Area 88 (Japan)**
-* **area88ka - Area 88 (Korean Translation, Type A)**
-* **area88kb - Area 88 (Korean Translation, Type B)**
-
-area88 (CRC) | area88ka (CRC) | area88kb (CRC)
-------|-------|------
-ar_36.12f (0x65030392)|ark_36.12f (0xfdf943f8)|ark_36.12f (0xfdf943f8)
-ar_42.12h (0xc48170de)|ark_42.12h (0x12d6b949)|ark_42.12h (0x12d6b949)
-ar_37.13f (0x33e9694b)|ark_37.13f (0xab132921)|ark_37.13f (0xab132921)
-ar_43.13h (0x7cc8fb9e)|ark_43.13h (0xaa9f3209)|ark_43.13h (0xaa9f3209)
-ar_34.10f (0xf6e80386)|ark_34.10f (0x862d6acd)|ark_34.10f (0x862d6acd)
-ar_40.10h (0xbe36c145)|ark_40.10h (0xeedaafc6)|ark_40.10h (0xeedaafc6)
-ar_35.11f (0x86d98ff3)|ark_35.11f (0x3296de2e)|ark_35.11f (0x3296de2e)
-ar_41.11h (0x758893d3)|ark_41.11h (0xf683c73b)|ark_41.11h (0xf683c73b)
-ar_09.4b (0xdb9376f8)|arka_09.4b (0xb9c90526)|arkb_09.4b (0xb9c90526)
-ar_01.4a (0x392151b4)|arka_01.4a (0x8ea8c199)|arkb_01.4a (0x8ea8c199)
-ar_13.9b (0x81436481)|arka_13.9b (0xefa00a7a)|arkb_13.9b (0xefa00a7a)
-ar_05.9a (0xe246ed9f)|arka_05.9a (0xddc566c7)|arkb_05.9a (0xddc566c7)
-ar_24.5e (0x9cd6e2a3)|arka_24.5e (0xfe8c917d)|arkb_24.5e (0xfe8c917d)
-ar_17.5c (0x0b8e0df4)|arka_17.5c (0xbc079dd9)|arkb_17.5c (0xbc079dd9)
-ar_38.8h (0x8b9e75b9)|arka_38.8h (0xe57d1b42)|arkb_38.8h (0xe57d1b42)
-ar_32.8f (0xdb6acdcf)|arka_32.8f (0xe4e94697)|arkb_32.8f (0xe4e94697)
-ar_10.5b (0x4219b622)|arka_10.5b (0xcae95f23)|arkb_10.5b (0x4bf765fe)
-ar_02.5a (0xbac5dec5)|arka_02.5a (0x372cb9ba)|arkb_02.5a (0xbccaad4c)
-ar_14.10b (0xe6bae179)|arka_14.10b (0xb64f66ac)|arkb_14.10b (0xa2cf621b)
-ar_06.10a (0xc8f04223)|arka_06.10a (0x424f6874)|arkb_06.10a (0x8f079805)
-ar_25.7e (0x15ccf981)|arka_25.7e (0x6be261bd)|arkb_25.7e (0x10a179bf)
-ar_18.7c (0x9336db6a)|arka_18.7c (0xb1f8c0be)|arkb_18.7c (0x8fd8f843)
-ar_39.9h (0x9b8e1363)|arka_39.9h (0xea9d99c5)|arkb_39.9h (0xbd3a33a8)
-ar_33.9f (0x3968f4b5)|arka_33.9f (0x04873733)|arkb_33.9f (0x1ff1031f)
 
 ***
 ## [[CPS-1] 더 퍼니셔 - 한글 패치 v1.0](https://dsno.tistory.com/3977)
