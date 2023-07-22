@@ -1,8 +1,40 @@
-## EmuELEC 사용자를 위한 FBNeo 한글 패치 정보 (2023-07-15)
+## EmuELEC 사용자를 위한 FBNeo 한글 패치 정보 (2023-07-16)
 FBNeo core 는 1.0.0.3이 개발 중이며, 거의 매일 update가 진행중입니다. core 버전에 맞는 romset으로 구동시켜야 정상적인 동작이 가능합니다.  
 EmuELEC에 탑재된 fbneo core는 rom파일 이름 및 zip 파일 내의 각 파일에 대한 이름과 CRC를 check하여 완벽하게 일치하는 경우에만 실행됩니다.  
 한글 패치는 fbneo 개발진에 의해 rom 파일 이름이나 구성이 정의되지 않아 별도의 정의가 필요하며, 아래 정보들은 EmuELEC의 fbneo core에 적용된 파일명 및 CRC를 확인할 수 있도록 해 놓은 자료들 입니다.  
 한글 패치를 직접 하신 분은 아래의 내용을 이해할 수 있으리라 생각되므로 사용법에 대한 설명은 생략합니다.
+
+***
+## [[CPS-1] 나이츠 오브 더 라운드 - 한글 패치 v1.01](https://dsno.tistory.com/3974)
+![image](https://github.com/british-choi/EmuELEC/assets/64050109/575e18be-77f3-4f3c-9aee-02fcc16a7231)
+
+* **knightsj - Knights of the Round (911127 Japan, B-Board 91634B-2)**
+* **knightsk - Knights of the Round (911127 Korean Translation, B-Board 91634B-2)**
+
+knightsj (CRC) | knightsk (CRC)
+------|-------
+kr_23j.8f(0xeae7417f)|kr_23k.8f(0xba6ba819)
+kr_05.7a(0x1f4298d2)|kr_05k.7a(0x54c19345)
+kr_06.8a(0x37fa8751)|kr_06k.8a(0xb5339fdc)
+kr_07.9a(0x0200bc3d)|kr_07k.9a(0x4983b7aa)
+kr_08.10a(0x0bb2b4e7)|kr_08k.10a(0x897bac6a)
+
+***
+## [[CPS-1] 캡틴 코만도 - 한글 패치 v1.01](https://dsno.tistory.com/4199)
+![캡틴 코만도](https://img1.daumcdn.net/thumb/R1280x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdn%2F5h7Z3%2Fbtrhc7h0kOd%2Fegk3XFsgQBe3buRRpwKBMk%2Fimg.png)
+
+* **captcommj - Captain Commando (911202 Japan)**
+* **captcommk - Captain Commando (911202 Korean Translation)**
+
+captcommj (CRC) | captcommk (CRC)
+------|-------
+ccj_22f.7f (0x0fd34195)|cck_22f.7f (0x216fe8e9)
+ccj_24f.9e (0x3a794f25)|cck_24f.9e (0x6856b740)
+ccj_28f.9f (0xfc3c2906)|cck_28f.9f (0xb5ec9706)
+cc_05.7a (0x28718bed)|cck_05.7a (0xd101891d)
+cc_06.8a (0xd4acc53a)|cck_06.8a (0x0062a179)
+cc_07.9a (0x0c69f151)|cck_07.9a (0xf519f3a1)
+cc_08.10a (0x1f9ebb97)|cck_08.10a (0xcb50dfd4)
 
 ***
 ## [[CPS-1] 에어리어 88 - 한글 패치 v1.01](https://dsno.tistory.com/4198)
@@ -478,23 +510,6 @@ kd_14.7c (0x9ef36604)|kdk_14.7c (0xa31352dd)
 kd_16.9c (0x402b9b4f)|kdk_16.9c (0xc64a44a0)
 
 ***
-## [[CPS-1] 캡틴 코만도 - 한글 패치 v1.0](https://dsno.tistory.com/4199)
-![캡틴 코만도](https://img1.daumcdn.net/thumb/R1280x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdn%2F5h7Z3%2Fbtrhc7h0kOd%2Fegk3XFsgQBe3buRRpwKBMk%2Fimg.png)
-
-* **captcommj - Captain Commando (911202 Japan)**
-* **captcommk - Captain Commando (911202 Korean Translation)**
-
-captcommj (CRC) | captcommk (CRC)
-------|-------
-ccj_22f.7f (0x0fd34195)|cck_22f.7f (0x216fe8e9)
-ccj_24f.9e (0x3a794f25)|cck_24f.9e (0x6856b740)
-ccj_28f.9f (0xfc3c2906)|cck_28f.9f (0xb5ec9706)
-cc_05.7a (0x28718bed)|cck_05.7a (0x3c7b514c)
-cc_06.8a (0xd4acc53a)|cck_06.8a (0xdbcf6c0e)
-cc_07.9a (0x0c69f151)|cck_07.9a (0x18632bf0)
-cc_08.10a (0x1f9ebb97)|cck_08.10a (0x10fd12a3)
-
-***
 ## [[CPS-1] 더 퍼니셔 - 한글 패치 v1.0](https://dsno.tistory.com/3977)
 ![image](https://github.com/british-choi/EmuELEC/assets/64050109/e304f168-56a4-42d2-b955-651ad25c0fc9)
 
@@ -508,21 +523,6 @@ ps_01.3a(0x77b7ccab)|psk_01.3a(0xd3ab3ef8)
 ps_02.4a(0x0122720b)|psk_02.4a(0x2c8286ea)
 ps_03.5a(0x64fa58d4)|psk_03.5a(0xc0e6aa87)
 ps_04.6a(0x60da42c8)|psk_04.6a(0x4d7ab629)
-
-***
-## [[CPS-1] 나이츠 오브 더 라운드 - 한글 패치 v1.0](https://dsno.tistory.com/3974)
-![image](https://github.com/british-choi/EmuELEC/assets/64050109/575e18be-77f3-4f3c-9aee-02fcc16a7231)
-
-* **knightsj - Knights of the Round (911127 Japan, B-Board 91634B-2)**
-* **knightsk - Knights of the Round (911127 Korean Translation, B-Board 91634B-2)**
-
-knightsj (CRC) | knightsk (CRC)
-------|-------
-kr_23j.8f(0xeae7417f)|kr_23k.8f(0x165868ca)
-kr_05.7a(0x1f4298d2)|kr_05k.7a(0xd3844920)
-kr_06.8a(0x37fa8751)|kr_06k.8a(0x492f65a7)
-kr_07.9a(0x0200bc3d)|kr_07k.9a(0xcec66dcf)
-kr_08.10a(0x0bb2b4e7)|kr_08k.10a(0x75675611)
 
 ***
 ## [[CPS-1] 스트리트 파이터 제로 - 한글 패치 v1.0](https://dsno.tistory.com/3973)
