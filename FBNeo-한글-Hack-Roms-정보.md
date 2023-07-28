@@ -5,6 +5,80 @@ EmuELEC에 탑재된 fbneo core는 rom파일 이름 및 zip 파일 내의 각 �
 한글 패치를 직접 하신 분은 아래의 내용을 이해할 수 있으리라 생각되므로 사용법에 대한 설명은 생략합니다.
 
 ***
+## [[CPS-1] 더 퍼니셔 - 한글 패치 v1.01](https://dsno.tistory.com/3977)
+![image](https://github.com/british-choi/EmuELEC/assets/64050109/e304f168-56a4-42d2-b955-651ad25c0fc9)
+
+* **punisherj - The Punisher (930422 Japan)**
+* **punisherk - The Punisher (930422 Korean Translation)**
+
+punisherj (CRC) | punisherk (CRC)
+------|-------
+psj_22.7f(0xe01036bc)|psk_22.7f(0x439b2bcf)
+ps_01.3a(0x77b7ccab)|psk_01.3a(0x055de2d5)
+ps_02.4a(0x0122720b)|psk_02.4a(0x21bfedd1)
+ps_03.5a(0x64fa58d4)|psk_03.5a(0x161076aa)
+ps_04.6a(0x60da42c8)|psk_04.6a(0x4047dd12)
+
+***
+## [[CPS-2] 록맨: 더 파워 배틀 - 한글 패치 v1.01](https://dsno.tistory.com/1484)
+![image](https://github.com/british-choi/EmuELEC/assets/64050109/16b5b078-80cc-49a8-bde2-bcd1a97ec0c3)
+
+* **rmancp2j - Rockman: The Power Battle (950922 Japan)**
+* **rmancp2k - Rockman - The Power Battle (950922 Korean Translation)**
+
+rmancp2j (CRC) | rmancp2k (CRC)
+------|-------
+rcmj.03a (0x30559f60)|rcmk.03a (0x09512f87)
+rcmj.04a (0x5efc9366)|rcmk.04a (0x09c95de1)
+rcm.73 (0x774c6e04)|rcmk.73 (0x11542f04)
+rcm.63 (0xacad7c62)|rcmk.63 (0x922ece19)
+rcm.83 (0x6af30499)|rcmk.83 (0x0ceb4599)
+rcm.93 (0x7a5a5166)|rcmk.93 (0x44d9e31d)
+rcm.75 (0x70a73f99)|rcmk.75 (0x0be9a313)
+rcm.65 (0xecedad3d)|rcmk.65 (0xcc022b9a)
+rcm.85 (0x3d6186d8)|rcmk.85 (0x53a5e239)
+rcm.95 (0x8c7700f1)|rcmk.95 (0xa256c1d0)
+
+***
+## [[CPS-1] 록맨: 더 파워 배틀 - 한글 패치 v1.01](https://dsno.tistory.com/1485)
+![image](https://github.com/british-choi/EmuELEC/assets/64050109/76040f7f-e26b-4f6a-aca9-ab6a84381194)
+
+* **rockmanj - Rockman - the power battle (950922 Japan)**
+* **rockmank - Rockman - the power battle (950922 Korean Translation)**
+
+rockmanj (CRC) | rockmank (CRC)
+------|-------
+rcm_23a.8f (0xefd96cb2)|rcmk_23.8f (0xcb60d510)
+rcm_22a.7f (0x8729a689)|rcmk_22.7f (0xee2b97ff)
+rcm_01.3a (0x6ecdf13f)|rcmk_01.3a (0x4c736693)
+rcm_02.4a (0x944d4f0f)|rcmk_02.4a (0xab0ef46b)
+rcm_03.5a (0x36f3073c)|rcmk_03.5a (0x144d9090)
+rcm_04.6a (0x54e622ff)|rcmk_04.6a (0x6ba5999b)
+rcm_10.3c (0x4dc8ada9)|rcmk_10.3c (0x4cb36768)
+rcm_11.4c (0xf2b9ee06)|rcmk_11.4c (0x955c63e4)
+rcm_12.5c (0xfed5f203)|rcmk_12.5c (0xd62c851f)
+rcm_13.6c (0x5069d4a9)|rcmk_13.6c (0x278d0ea3)
+
+***
+## [[CPS-1] 더 킹 오브 드래곤즈 - 한글 패치 v1.01](https://dsno.tistory.com/4200)
+![image](https://github.com/british-choi/EmuELEC/assets/64050109/11926f40-4c3d-4b6d-804e-d9b7ca55d7d8)
+
+* **kodj - The King of Dragons (Japan 910805, B-Board 90629B-3)**
+* **kodk - The King of Dragons (Korean Translation 910805, B-Board 90629B-3)**
+
+kodj (CRC) | kodk (CRC)
+------|-------
+kdj_30a.11e (0xebc788ad)|kdk_30a.11e (0xdccccf4f)
+kdj_37a.11f (0xe55c3529)|kdk_37a.11f (0x1cb9a149)
+kdj_31a.12e (0xc710d722)|kdk_31a.12e (0x622dd533)
+kdj_38a.12f (0x57d6ed3a)|kdk_38a.12f (0x4cb36b59)
+kd_33.6f (0x9bd7ad4b)|kdk_33.6f (0x260f5607)
+kd_15.8c (0x113358f3)|kdk_15.8c (0x1cc076e1)
+kd_17.10c (0x38853c44)|kdk_17.10c (0xefa0ffa3)
+kd_14.7c (0x9ef36604)|kdk_14.7c (0x93004816)
+kd_16.9c (0x402b9b4f)|kdk_16.9c (0x970e58a8)
+
+***
 ## [[CPS-1] 나이츠 오브 더 라운드 - 한글 패치 v1.01](https://dsno.tistory.com/3974)
 ![image](https://github.com/british-choi/EmuELEC/assets/64050109/575e18be-77f3-4f3c-9aee-02fcc16a7231)
 
@@ -13,11 +87,11 @@ EmuELEC에 탑재된 fbneo core는 rom파일 이름 및 zip 파일 내의 각 �
 
 knightsj (CRC) | knightsk (CRC)
 ------|-------
-kr_23j.8f(0xeae7417f)|kr_23k.8f(0xba6ba819)
-kr_05.7a(0x1f4298d2)|kr_05k.7a(0x54c19345)
-kr_06.8a(0x37fa8751)|kr_06k.8a(0xb5339fdc)
-kr_07.9a(0x0200bc3d)|kr_07k.9a(0x4983b7aa)
-kr_08.10a(0x0bb2b4e7)|kr_08k.10a(0x897bac6a)
+kr_23j.8f(0xeae7417f)|krk_23.8f(0xba6ba819)
+kr_05.7a(0x1f4298d2)|krk_05k.7a(0x54c19345)
+kr_06.8a(0x37fa8751)|krk_06.8a(0xb5339fdc)
+kr_07.9a(0x0200bc3d)|krk_07.9a(0x4983b7aa)
+kr_08.10a(0x0bb2b4e7)|krk_08.10a(0x897bac6a)
 
 ***
 ## [[CPS-1] 캡틴 코만도 - 한글 패치 v1.01](https://dsno.tistory.com/4199)
@@ -31,10 +105,10 @@ captcommj (CRC) | captcommk (CRC)
 ccj_22f.7f (0x0fd34195)|cck_22f.7f (0x216fe8e9)
 ccj_24f.9e (0x3a794f25)|cck_24f.9e (0x6856b740)
 ccj_28f.9f (0xfc3c2906)|cck_28f.9f (0xb5ec9706)
-cc_05.7a (0x28718bed)|cck_05.7a (0xd101891d)
-cc_06.8a (0xd4acc53a)|cck_06.8a (0x0062a179)
-cc_07.9a (0x0c69f151)|cck_07.9a (0xf519f3a1)
-cc_08.10a (0x1f9ebb97)|cck_08.10a (0xcb50dfd4)
+cc_05.7a (0x28718bed)|cck_05.7a (0xedb5ac44)
+cc_06.8a (0xd4acc53a)|cck_06.8a (0x93000eec)
+cc_07.9a (0x0c69f151)|cck_07.9a (0xc9add6f8)
+cc_08.10a (0x1f9ebb97)|cck_08.10a (0x58327041)
 
 ***
 ## [[CPS-1] 에어리어 88 - 한글 패치 v1.01](https://dsno.tistory.com/4198)
@@ -271,11 +345,11 @@ u34.bin (0x2a2e2eeb)|u34k.bin (0x801fc802)
 
 ffightaec2 (CRC) | ffightaec2k (CRC)
 ------|-------
-ff-23m.8h (0xb598d599)|ff-23mk.8h (0x1121b009)
-ff-5m.7a (0x3f4028c5)|ff-5mk.7a (0x4f08cd2d)
-ff-7m.9a (0xbe3858b0)|ff-7mk.9a (0x780f6593)
-ff-1m.3a (0xed622314)|ff-1mk.3a (0x9d2ac6fc)
-ff-3m.5a (0xd65b53e9)|ff-3mk.5a (0x106c6eca)
+ff-23m.8h (0xb598d599)|ffk-23m.8h (0x1121b009)
+ff-5m.7a (0x3f4028c5)|ffk-5m.7a (0x4f08cd2d)
+ff-7m.9a (0xbe3858b0)|ffk-7m.9a (0x780f6593)
+ff-1m.3a (0xed622314)|ffk-1m.3a (0x9d2ac6fc)
+ff-3m.5a (0xd65b53e9)|ffk-3m.5a (0x106c6eca)
 
 ***
 ## [[CPS-2] 록맨 2: 더 파워 파이터즈 - 한글 패치 v1.00](https://dsno.tistory.com/1483)
@@ -292,46 +366,6 @@ rm2.14m (0x9b1f00b4)|rm2k.14m (0x712ccd27)
 rm2.16m (0xc2bb0c24)|rm2k.16m (0xba4cc30b)
 rm2.18m (0x12257251)|rm2k.18m (0x53cb1a05)
 rm2.20m (0xf9b6e786)|rm2k.20m (0x7b019f2c)
-
-***
-## [[CPS-2] 록맨: 더 파워 배틀 - 한글 패치 v1.00](https://dsno.tistory.com/1484)
-![image](https://github.com/british-choi/EmuELEC/assets/64050109/16b5b078-80cc-49a8-bde2-bcd1a97ec0c3)
-
-* **rmancp2j - Rockman: The Power Battle (950922 Japan)**
-* **rmancp2k - Rockman - The Power Battle (950922 Korean Translation)**
-
-rmancp2j (CRC) | rmancp2k (CRC)
-------|-------
-rcmj.03a (0x30559f60)|rcmk.03a (0x09512f87)
-rcmj.04a (0x5efc9366)|rcmk.04a (0x09c95de1)
-rcm.73 (0x774c6e04)|rcmk.73 (0x11542f04)
-rcm.63 (0xacad7c62)|rcmk.63 (0x922ece19)
-rcm.83 (0x6af30499)|rcmk.83 (0x0ceb4599)
-rcm.93 (0x7a5a5166)|rcmk.93 (0x44d9e31d)
-rcm.75 (0x70a73f99)|rcmk.75 (0xb346f994)
-rcm.65 (0xecedad3d)|rcmk.65 (0xc49b7155)
-rcm.85 (0x3d6186d8)|rcmk.85 (0xc1205f95)
-rcm.95 (0x8c7700f1)|rcmk.95 (0x32f96719)
-
-***
-## [[CPS-1] 록맨: 더 파워 배틀 - 한글 패치 v1.00](https://dsno.tistory.com/1485)
-![image](https://github.com/british-choi/EmuELEC/assets/64050109/76040f7f-e26b-4f6a-aca9-ab6a84381194)
-
-* **rockmanj - Rockman - the power battle (950922 Japan)**
-* **rockmank - Rockman - the power battle (950922 Korean Translation)**
-
-rockmanj (CRC) | rockmank (CRC)
-------|-------
-rcm_23a.8f (0xefd96cb2)|rcm_23k.8f (0xcb60d510)
-rcm_22a.7f (0x8729a689)|rcm_22k.7f (0xee2b97ff)
-rcm_01.3a (0x6ecdf13f)|rcm_01k.3a (0x4c736693)
-rcm_02.4a (0x944d4f0f)|rcm_02k.4a (0xab0ef46b)
-rcm_03.5a (0x36f3073c)|rcm_03k.5a (0x144d9090)
-rcm_04.6a (0x54e622ff)|rcm_04k.6a (0x6ba5999b)
-rcm_10.3c (0x4dc8ada9)|rcm_10k.3c (0xc4b5a6fc)
-rcm_11.4c (0xf2b9ee06)|rcm_11k.4c (0xd837cd36)
-rcm_12.5c (0xfed5f203)|rcm_12k.5c (0x263804b5)
-rcm_13.6c (0x5069d4a9)|rcm_13k.6c (0xdad13d11)
 
 ***
 ## [[Psikyo 1st Generation] 건버드 - 한글 패치 v1.00](https://dsno.tistory.com/1486)
@@ -357,11 +391,11 @@ u25.bin (0xef652e0c)|u25k.bin (0xcf571ff8)
 
 csclubj (CRC) | csclubk (CRC)
 ------|-------
-cscj.03 (0xec4ddaa2)|csck.03 (0x553cd695)
-csc.14m (0xe8904afa)|csck.14m (0xbbc331b6)
-csc.16m (0xc98c8079)|csck.16m (0x6b3e7280)
-csc.18m (0xc030df5a)|csck.18m (0xdf65f3ee)
-csc.20m (0xb4e55863)|csck.20m (0x1ccb5969)
+cscj.03 (0xec4ddaa2)|csck.03 (0xf64cc8e5)
+csc.14m (0xe8904afa)|csck.14m (0xaf69c781)
+csc.16m (0xc98c8079)|csck.16m (0x60fd4794)
+csc.18m (0xc030df5a)|csck.18m (0x9e8a3643)
+csc.20m (0xb4e55863)|csck.20m (0xeefb5de5)
 
 ***
 ## [[CPS-2] 던전스 & 드래곤스: 타워 오브 둠 - 한글 패치 v0.91](https://dsno.tistory.com/7507)
@@ -375,14 +409,14 @@ ddtodj (CRC) | ddtodk (CRC)
 dadj.03c (0x0b1b5798)|dadk.03c (0x84ba3e82)
 dadj.04c (0xc6a2fbc8)|dadk.04c (0x8112a66f)
 dad.06a (0x6225495a)|dadk.06a (0xd842d2f6)
-dad.13m (0xda3cb7d6)|dadk.13m (0x8f910453)
-dad.15m (0x92b63172)|dadk.15m (0x68867061)
-dad.17m (0xb98757f5)|dadk.17m (0xfed892ad)
-dad.19m (0x8121ce46)|dadk.19m (0xf3074c70)
-dad.14m (0x837e6f3f)|dadk.14m (0x2c8917c5)
-dad.16m (0xf0916bdb)|dadk.16m (0x84bbbe5f)
-dad.18m (0xcef393ef)|dadk.18m (0x6104eb15)
-dad.20m (0x8953fe9e)|dadk.20m (0xfd792b1a)
+dad.13m (0xda3cb7d6)|dadk.13m (0x7fbf1c70)
+dad.15m (0x92b63172)|dadk.15m (0x6da65188)
+dad.17m (0xb98757f5)|dadk.17m (0x4e09547a)
+dad.19m (0x8121ce46)|dadk.19m (0x36654430)
+dad.14m (0x837e6f3f)|dadk.14m (0x35b92a56)
+dad.16m (0xf0916bdb)|dadk.16m (0x80987980)
+dad.18m (0xcef393ef)|dadk.18m (0x7834d686)
+dad.20m (0x8953fe9e)|dadk.20m (0xf95aecc5)
 
 ***
 ## [[CPS-2] 에이리언 vs 프레데터 - 한글 패치 v1.0](https://dsno.tistory.com/7506)
@@ -393,13 +427,13 @@ dad.20m (0x8953fe9e)|dadk.20m (0xfd792b1a)
 
 avspj (CRC) | avspk (CRC)
 ------|-------
-avpj.03d (0x49799119)|avpk.03d (0xa25bbd1f)
+avpj.03d (0x49799119)|avpk.03d (0x2d12ee9a)
 avpj.04d (0x8cd2bba8)|avpk.04d (0x48d480b8)
 avp.05d (0xfbfb5d7a)|avpk.05d (0xa8dfff2e)
-avp.14m (0x39933b1e)|avpk.14m (0x9f2d4e17)
-avp.16m (0x85412860)|avpk.16m (0x39cf7494)
-avp.18m (0x2e2beb06)|avpk.18m (0x88959e0f)
-avp.20m (0xe4798d1a)|avpk.20m (0x58f7d1ee)
+avp.14m (0x39933b1e)|avpk.14m (0x893a2d85)
+avp.16m (0x85412860)|avpk.16m (0x89d1a27b)
+avp.18m (0x2e2beb06)|avpk.18m (0x9e82fd9d)
+avp.20m (0xe4798d1a)|avpk.20m (0xe8e90701)
 
 ***
 ## [[CPS-1] 파이널 파이트 - 한글 패치 v1.0](https://dsno.tistory.com/4203)
@@ -489,40 +523,6 @@ dm_22.8e (0x37c9b6c6)|dmk_22.8e (0x7c0ea715)
 dm_21.8c (0x2f1345b4)|dmk_21.8c (0xd3c0ca93)
 dm_26.10e (0x3c2a212a)|dmk_26.10e (0x2379a091)
 dm_25.10c (0x889aac05)|dmk_25.10c (0x2ec40b73)
-
-***
-## [[CPS-1] 더 킹 오브 드래곤즈 - 한글 패치 v1.0](https://dsno.tistory.com/4200)
-![image](https://github.com/british-choi/EmuELEC/assets/64050109/11926f40-4c3d-4b6d-804e-d9b7ca55d7d8)
-
-* **kodj - The King of Dragons (Japan 910805, B-Board 90629B-3)**
-* **kodk - The King of Dragons (Korean Translation 910805, B-Board 90629B-3)**
-
-kodj (CRC) | kodk (CRC)
-------|-------
-kdj_30a.11e (0xebc788ad)|kdk_30a.11e (0xdccccf4f)
-kdj_37a.11f (0xe55c3529)|kdk_37a.11f (0x1cb9a149)
-kdj_31a.12e (0xc710d722)|kdk_31a.12e (0x622dd533)
-kdj_38a.12f (0x57d6ed3a)|kdk_38a.12f (0x4cb36b59)
-kd_33.6f (0x9bd7ad4b)|kdk_33.6f (0x260f5607)
-kd_15.8c (0x113358f3)|kdk_15.8c (0x2cd36c2a)
-kd_17.10c (0x38853c44)|kdk_17.10c (0xbee4e3ab)
-kd_14.7c (0x9ef36604)|kdk_14.7c (0xa31352dd)
-kd_16.9c (0x402b9b4f)|kdk_16.9c (0xc64a44a0)
-
-***
-## [[CPS-1] 더 퍼니셔 - 한글 패치 v1.0](https://dsno.tistory.com/3977)
-![image](https://github.com/british-choi/EmuELEC/assets/64050109/e304f168-56a4-42d2-b955-651ad25c0fc9)
-
-* **punisherj - The Punisher (930422 Japan)**
-* **punisherk - The Punisher (930422 Korean Translation)**
-
-punisherj (CRC) | punisherk (CRC)
-------|-------
-psj_22.7f(0xe01036bc)|psk_22.7f(0x06b27d76)
-ps_01.3a(0x77b7ccab)|psk_01.3a(0xd3ab3ef8)
-ps_02.4a(0x0122720b)|psk_02.4a(0x2c8286ea)
-ps_03.5a(0x64fa58d4)|psk_03.5a(0xc0e6aa87)
-ps_04.6a(0x60da42c8)|psk_04.6a(0x4d7ab629)
 
 ***
 ## [[CPS-1] 스트리트 파이터 제로 - 한글 패치 v1.0](https://dsno.tistory.com/3973)
